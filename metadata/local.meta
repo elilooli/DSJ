@@ -1,0 +1,33 @@
+[app/ui]
+version = 10.0.2
+modtime = 1786631874.539513000
+
+[app/launcher]
+version = 10.0.2
+modtime = 1786631874.540999000
+
+[]
+access = read : [ * ], write : [ admin, power ]
+export = system
+version = 10.0.2
+modtime = 1786631921.584252000
+
+[savedsearches/Endpoint%20-%20Unusual%20Process%20with%20MOF%20File%20Activity%20-%20Rule]
+owner = eli
+version = 10.0.2
+modtime = 1786686766.439390000
+
+[savedsearches/Endpoint%20-%20Suspicious%20MOF%20Compilation%20via%20mofcomp.exe%20-%20Rule]
+owner = eli
+version = 10.0.2
+modtime = 1786686757.511448000
+
+[savedsearches/Endpoint%20-%20Suspicious%20WMI%20Event%20Content%20-%20Rule]
+owner = eli
+version = 10.0.2
+modtime = 1786686856.220269000
+
+[savedsearches/Endpoint%20-%20Suspicious%20WMI%20Namespace%20-%20Rule]
+owner = eli
+version = 10.0.2
+modtime = 1786687115.130932000

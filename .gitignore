@@ -1,0 +1,7 @@
+*.log
+*.pyc
+.DS_Store
+*.pem
+*.key
+*.p12
+*.pfx
